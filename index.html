@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Агентство недвижимости | Подбор и продажа недвижимости</title>
+
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- КНОПКА НАВЕРХ -->
+<button id="scrollTop">↑</button>
+
+<!-- POPUP ФОРМА -->
+<div class="popup" id="popupForm">
+<div class="popup-content">
+
+<span class="close-popup">&times;</span>
+
+<h2>Оставьте заявку</h2>
+<p>Наш специалист свяжется с вами в ближайшее время</p>
+
+<form>
+
+<input type="text" placeholder="Ваше имя" required>
+
+<input type="tel" placeholder="Телефон" required>
+
+<select>
+<option>Я хочу купить недвижимость</option>
+<option>Я хочу продать недвижимость</option>
+<option>Нужна консультация</option>
+</select>
+
+<textarea placeholder="Комментарий"></textarea>
+
+<button type="submit" class="btn-primary">Отправить заявку</button>
+
+</form>
+</div>
+</div>
+
+
+<!-- HEADER -->
+<header>
+
+<div class="container header-inner">
+
+<div class="logo">
+EstatePro
+</div>
+
+<nav>
+<a href="#about">О нас</a>
+<a href="#services">Услуги</a>
+<a href="#steps">Как мы работаем</a>
+<a href="#contacts">Контакты</a>
+</nav>
+
+<button class="btn-primary open-popup">
+Получить консультацию
+</button>
+
+</div>
+
+</header>
+
+
+<!-- HERO SCREEN -->
+<section class="hero">
+
+<div class="container hero-content">
+
+<h1>
+Поможем купить или продать недвижимость <span>быстро и выгодно</span>
+</h1>
+
+<p>
+Подберем лучшие объекты, проведём юридическую проверку и сопроводим сделку до получения ключей.
+</p>
+
+<div class="hero-buttons">
+
+<button class="btn-primary open-popup">
+Подобрать недвижимость
+</button>
+
+<button class="btn-secondary open-popup">
+Продать объект
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="about">
+
+<div class="container">
+
+<h2>Надёжное агентство недвижимости</h2>
+
+<p class="section-text">
+Мы помогаем клиентам покупать и продавать недвижимость без стресса, рисков и переплат. 
+Наша команда экспертов анализирует рынок, подбирает лучшие варианты и сопровождает сделку на каждом этапе.
+</p>
+
+<div class="about-stats">
+
+<div class="stat">
+<h3>10+</h3>
+<p>лет на рынке</p>
+</div>
+
+<div class="stat">
+<h3>500+</h3>
+<p>успешных сделок</p>
+</div>
+
+<div class="stat">
+<h3>100%</h3>
+<p>юридическая безопасность</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section id="services" class="services">
+
+<div class="container">
+
+<h2>Наши услуги</h2>
+
+<div class="services-grid">
+
+<div class="service-card">
+
+<h3>Покупка недвижимости</h3>
+
+<p>
+Подберём лучшие квартиры, дома и инвестиционные объекты под ваш бюджет.
+</p>
+
+<ul>
+<li>Анализ рынка</li>
+<li>Подбор объектов</li>
+<li>Юридическая проверка</li>
+<li>Сопровождение сделки</li>
+</ul>
+
+<button class="btn-primary open-popup">
+Подобрать объект
+</button>
+
+</div>
+
+
+<div class="service-card">
+
+<h3>Продажа недвижимости</h3>
+
+<p>
+Продадим вашу недвижимость быстро и по максимально выгодной цене.
+</p>
+
+<ul>
+<li>Оценка стоимости</li>
+<li>Маркетинг объекта</li>
+<li>Поиск покупателей</li>
+<li>Юридическое сопровождение</li>
+</ul>
+
+<button class="btn-primary open-popup">
+Продать объект
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ADVANTAGES -->
+<section class="advantages">
+
+<div class="container">
+
+<h2>Почему выбирают нас</h2>
+
+<div class="advantages-grid">
+
+<div class="advantage">
+<h3>Экспертность</h3>
+<p>Глубокое знание рынка недвижимости.</p>
+</div>
+
+<div class="advantage">
+<h3>Безопасность</h3>
+<p>Полная юридическая проверка объектов.</p>
+</div>
+
+<div class="advantage">
+<h3>Скорость</h3>
+<p>Быстрый подбор и проведение сделки.</p>
+</div>
+
+<div class="advantage">
+<h3>Поддержка</h3>
+<p>Сопровождение клиента на каждом этапе.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- STEPS -->
+<section id="steps" class="steps">
+
+<div class="container">
+
+<h2>Как мы работаем</h2>
+
+<div class="steps-grid">
+
+<div class="step">
+<span>01</span>
+<h3>Заявка</h3>
+<p>Вы оставляете заявку на сайте.</p>
+</div>
+
+<div class="step">
+<span>02</span>
+<h3>Консультация</h3>
+<p>Мы анализируем ваш запрос.</p>
+</div>
+
+<div class="step">
+<span>03</span>
+<h3>Подбор</h3>
+<p>Предлагаем лучшие варианты недвижимости.</p>
+</div>
+
+<div class="step">
+<span>04</span>
+<h3>Сделка</h3>
+<p>Сопровождаем вас до получения ключей.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta">
+
+<div class="container">
+
+<h2>Получите подбор недвижимости уже сегодня</h2>
+
+<p>
+Оставьте заявку и получите персональную подборку объектов под ваш бюджет.
+</p>
+
+<button class="btn-primary open-popup">
+Получить подборку
+</button>
+
+</div>
+
+</section>
+
+
+<!-- CONTACTS -->
+<section id="contacts" class="contacts">
+
+<div class="container">
+
+<h2>Контакты</h2>
+
+<p>Телефон: +49 000 000000</p>
+<p>Email: info@estatepro.com</p>
+<p>Адрес: Frankfurt am Main</p>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+<div class="container footer-inner">
+
+<p>© 2026 EstatePro. Все права защищены.</p>
+
+</div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
